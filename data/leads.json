@@ -1,4 +1,100 @@
 {
+ "01e87cfb6bb3": {
+  "address": null,
+  "applicant": null,
+  "category": "bids",
+  "city": "Tampa",
+  "county": "Pinellas",
+  "description": "City of Tampa re-bid solicitation for traffic signs (bid-discount basis) for use by various city departments.",
+  "design_team": null,
+  "due_date": null,
+  "est_value": null,
+  "excluded_because": [
+   "not commercial or residential building work"
+  ],
+  "first_seen": "2026-12-07",
+  "flags": [],
+  "hearing_date": null,
+  "history": [
+   {
+    "date": "2026-12-07",
+    "source": "OpenGov bid alerts (Tampa, St. Pete, Pinellas County, Pinellas Schools)",
+    "stage": "bid_open"
+   }
+  ],
+  "is_public_bid": true,
+  "key": "01e87cfb6bb3",
+  "last_seen": "2026-12-07",
+  "new_construction": null,
+  "owner": "City of Tampa",
+  "project_type": "supply",
+  "reasons": [
+   "bid open"
+  ],
+  "reference": null,
+  "score": 20,
+  "sector": "other",
+  "single_trade": false,
+  "source_id": "opengov_email_alerts",
+  "source_name": "OpenGov bid alerts (Tampa, St. Pete, Pinellas County, Pinellas Schools)",
+  "source_url": "https://procurement.opengov.com",
+  "sqft": null,
+  "stage": "bid_open",
+  "tier": "excluded",
+  "title": "Traffic Signs (Bid-Discount) (Re-Bid)",
+  "units": null,
+  "url": "https://url856.opengov.com/ls/click?upn=u001.5qmbCqwQOTPvopPQAW5qNvHCEUBx86lrvxbKofnX-2B2TQvxzlH-2BQOzPtXLpFRN5AUNDFGnNpDQdUJNIKm67ViOT343WDR0IN3J0c21bh23Nk-3D1D9p_v5tiE2AyTGCtabgkOS4xkHElxwtXTwQ3qJuN-2B-2FPcPhn6uDQMwo5KlcxDVvCKsjN6jUeqFC-2BuPJUNcsLB4Y1oYBZLqw99095ksXcYkYPYxtYqIOlWoarzlxouG90DDRQBxhteXxhct1Ff6LOVYlUVMAm49q-2BsNOx-2FiR9wrZOYOLVG1wVHWV83Ikd2lrHb7ghiNvCaDtVwMLOJ-2BCiLY2QFoUxgolRCvs405f1klkyfdshVrM3x9wDyl6AsdwDNLRR9S5K52-2B3Bkc9l13VlOlLr9QJf5ZB9RAPHcYcEFtPfBxPdl3vsNc2OZcp7n-2BP6MA6wrxoSLL-2BKbK-2BE5vs2185mhdft58FAO5vD1WjPtRTpg3yVJF-2F-2Bkdjit-2F0eHvEJ5k4TKby-2Bl23H06PG6nF9xC1MsGcNgqPvjdny0bcgP3A4Y1N9b-2F67PInnbsTfi5gkx9dyFIyT4Y8JQxLr7ByStMwvUc8-2BnXq2uohpu966Z7r3L1oElpkevq2A-2Fm3mOjArV9Kjw9w8X16-2BBUxyR-2FHOfEkiJw-3D-3D",
+  "value_is_estimate": false,
+  "zip": null
+ },
+ "059ed8f3dee9": {
+  "address": null,
+  "applicant": null,
+  "category": "bids",
+  "city": null,
+  "county": "Pinellas",
+  "description": "City of Tampa solicitation for miscellaneous plumbing supplies for use by various city departments.",
+  "design_team": null,
+  "due_date": null,
+  "est_value": null,
+  "excluded_because": [
+   "not commercial or residential building work"
+  ],
+  "first_seen": "2026-12-07",
+  "flags": [],
+  "hearing_date": null,
+  "history": [
+   {
+    "date": "2026-12-07",
+    "source": "OpenGov bid alerts (Tampa, St. Pete, Pinellas County, Pinellas Schools)",
+    "stage": "bid_open"
+   }
+  ],
+  "is_public_bid": true,
+  "key": "059ed8f3dee9",
+  "last_seen": "2026-12-07",
+  "new_construction": null,
+  "owner": "City of Tampa",
+  "project_type": "supply",
+  "reasons": [
+   "bid open"
+  ],
+  "reference": null,
+  "score": 20,
+  "sector": "other",
+  "single_trade": true,
+  "source_id": "opengov_email_alerts",
+  "source_name": "OpenGov bid alerts (Tampa, St. Pete, Pinellas County, Pinellas Schools)",
+  "source_url": "https://procurement.opengov.com",
+  "sqft": null,
+  "stage": "bid_open",
+  "tier": "excluded",
+  "title": "Miscellaneous Plumbing Supplies",
+  "units": null,
+  "url": "https://url856.opengov.com/ls/click?upn=u001.5qmbCqwQOTPvopPQAW5qNvHCEUBx86lrvxbKofnX-2B2TQvxzlH-2BQOzPtXLpFRN5AUNDFGnNpDQdUJNIKm67ViORGqEVKWMql2GL-2Fw-2BVOE32Y-3DAUdE_v5tiE2AyTGCtabgkOS4xkHElxwtXTwQ3qJuN-2B-2FPcPhn6uDQMwo5KlcxDVvCKsjN6jUeqFC-2BuPJUNcsLB4Y1oYBZLqw99095ksXcYkYPYxtYqIOlWoarzlxouG90DDRQBxhteXxhct1Ff6LOVYlUVMBFUQ2qJEJak7L9hPvKqs5-2FH2xnq4F-2FKUIvDFE9S7PE4NjIGt1KDcizWk3Nqz-2BOXidF-2B1ThMX-2F2AclGXB2ynyZ3rlAFRuTxDvuFoqu7-2BoQ3j5m1CR-2Fdpl3PYZc0XKkSZN83sHGd1PLf-2FhUg8vjLPiB6dFhsMAbN2tX3y21VdjTPCcfX63acSOBk2uhIx1gaCewYOn-2BD-2FFwJ36ES6wKkCP4dEf-2Fc9Vo-2F0MMcK1VJE2oHpJq4EThlWvnvzX8vme-2B46l3MRIETYCBLu0GVSTDiOJjVtoLpe-2BLyK1-2FDoKNqzDxflb-2F1mQFKhZ9tMFEdEJ-2FfIxN3Gkji-2Fu37jYVfADlGuRzzFvpr3xFRoCmK2dRlSsfY2CDv9hc8IxsQ8Pwvnl936ew-3D-3D",
+  "value_is_estimate": false,
+  "zip": null
+ },
  "07db36b2a89a": {
   "address": "2448 Nursery Road",
   "applicant": null,
@@ -42,6 +138,102 @@
   "title": "LUP2026-07002 Future Land Use Map Amendment, 2448 Nursery Road",
   "units": null,
   "url": "https://legistar2.granicus.com/clearwater/meetings/2026/10/3226_A_Community_Development_Board_26-10-20_Meeting_Agenda.pdf",
+  "value_is_estimate": false,
+  "zip": null
+ },
+ "124abb9acf77": {
+  "address": null,
+  "applicant": null,
+  "category": "bids",
+  "city": "St. Petersburg",
+  "county": "Pinellas",
+  "description": "Request for information gathering market data and budgetary cost estimates for purchasing, installing, and integrating TWIC card readers and driver's license readers at the St. Petersburg Municipal Marina.",
+  "design_team": null,
+  "due_date": null,
+  "est_value": null,
+  "excluded_because": [
+   "not commercial or residential building work"
+  ],
+  "first_seen": "2026-12-07",
+  "flags": [],
+  "hearing_date": null,
+  "history": [
+   {
+    "date": "2026-12-07",
+    "source": "OpenGov bid alerts (Tampa, St. Pete, Pinellas County, Pinellas Schools)",
+    "stage": "rfq"
+   }
+  ],
+  "is_public_bid": true,
+  "key": "124abb9acf77",
+  "last_seen": "2026-12-07",
+  "new_construction": null,
+  "owner": "City of St. Petersburg",
+  "project_type": "service_contract",
+  "reasons": [
+   "rfq"
+  ],
+  "reference": null,
+  "score": 20,
+  "sector": "other",
+  "single_trade": true,
+  "source_id": "opengov_email_alerts",
+  "source_name": "OpenGov bid alerts (Tampa, St. Pete, Pinellas County, Pinellas Schools)",
+  "source_url": "https://procurement.opengov.com",
+  "sqft": null,
+  "stage": "rfq",
+  "tier": "excluded",
+  "title": "TWIC Card and Driver's License Reader Solutions",
+  "units": null,
+  "url": "https://url856.opengov.com/ls/click?upn=u001.5qmbCqwQOTPvopPQAW5qNvHCEUBx86lrvxbKofnX-2B2TKtAfS9n9sPysfXRJbffahvSOTgf54b0YV0-2BrnQb8GwSOTYnkigW71kvmDZHlpaTk-3DUoVH_v5tiE2AyTGCtabgkOS4xkHElxwtXTwQ3qJuN-2B-2FPcPhn6uDQMwo5KlcxDVvCKsjN6jUeqFC-2BuPJUNcsLB4Y1oYBZLqw99095ksXcYkYPYxtYqIOlWoarzlxouG90DDRQBisKRDVMhut1d730x0B0WaEgBmdUbonQfLFcex7ftekZiLsAs0dK8KMtbeZxzp-2BVXh2syDuWS5EOONHvoV9tA2T8UPyX07sOz64A-2BSKRXYiVJKNP7w1SkqJWLNekSaMEvAMxMDPuKhvCrccR8iwxkwib2wCUxnoVpstCNquZ4DBcV9xU2ElYezHj-2FT-2ByhffzWCcobNRvMKor7A5PkqY6UFHD8B-2FLqtZpr39HvP5DQ76uvjEWAC3nD2C-2BbLMRCAYFtUTps8NgjHmyepp4o3oagqfwyMb-2BCLga9aa19q9G85lS1ZBb7-2Bs4lQqprYqCO-2BGJfHVPBBw0ksaDo-2BDILuvsdvi9eXZzVkhjr3JNsIVJd1rp8l-2BxNuMvC1hj3olxqa-2FtNmCC4ZvlhdcsObGHRV5TYN7ZSf6Bth9gli8L4JRqjXGU-3D",
+  "value_is_estimate": false,
+  "zip": null
+ },
+ "12998c5fc21b": {
+  "address": null,
+  "applicant": null,
+  "category": "bids",
+  "city": null,
+  "county": "Hillsborough",
+  "description": "As-needed term contract for culvert repair and replacement across the County, primarily south of I-4 and I-275, funded through CDBG-DR.",
+  "design_team": null,
+  "due_date": null,
+  "est_value": 14413043.9,
+  "excluded_because": [
+   "not commercial or residential building work"
+  ],
+  "first_seen": "2026-12-07",
+  "flags": [],
+  "hearing_date": null,
+  "history": [
+   {
+    "date": "2026-12-07",
+    "source": "Hillsborough County upcoming procurements",
+    "stage": "bid_open"
+   }
+  ],
+  "is_public_bid": true,
+  "key": "12998c5fc21b",
+  "last_seen": "2026-12-07",
+  "new_construction": false,
+  "owner": "Hillsborough County Engineering and Operations Department",
+  "project_type": "service_contract",
+  "reasons": [
+   "bid open"
+  ],
+  "reference": "IFB-27-00036",
+  "score": 20,
+  "sector": "other",
+  "single_trade": false,
+  "source_id": "hillsborough_upcoming",
+  "source_name": "Hillsborough County upcoming procurements",
+  "source_url": "https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/notice-of-select-upcoming-procurements",
+  "sqft": null,
+  "stage": "bid_open",
+  "tier": "excluded",
+  "title": "Stormwater CRRP Construction WORCS Contract CDBG-DR South",
+  "units": null,
+  "url": "https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/notice-of-select-upcoming-procurements",
   "value_is_estimate": false,
   "zip": null
  },
@@ -90,6 +282,54 @@
   "title": "FLD2026-08016 Commercial Dock and Boat Lift, 1591 Gulf Boulevard",
   "units": null,
   "url": "https://legistar2.granicus.com/clearwater/meetings/2026/11/3227_A_Community_Development_Board_26-11-19_Meeting_Agenda.pdf",
+  "value_is_estimate": false,
+  "zip": null
+ },
+ "15f0a50fdd0f": {
+  "address": null,
+  "applicant": null,
+  "category": "bids",
+  "city": null,
+  "county": "Pinellas",
+  "description": "As-needed work order contract for stormwater pipe removal and replacement and similar construction, including point repairs, pipe cleaning, and inspections, under Pinellas County's Remove and Replace Program.",
+  "design_team": null,
+  "due_date": null,
+  "est_value": null,
+  "excluded_because": [
+   "not commercial or residential building work"
+  ],
+  "first_seen": "2026-12-07",
+  "flags": [],
+  "hearing_date": null,
+  "history": [
+   {
+    "date": "2026-12-07",
+    "source": "OpenGov bid alerts (Tampa, St. Pete, Pinellas County, Pinellas Schools)",
+    "stage": "bid_open"
+   }
+  ],
+  "is_public_bid": true,
+  "key": "15f0a50fdd0f",
+  "last_seen": "2026-12-07",
+  "new_construction": null,
+  "owner": "Pinellas County Public Works",
+  "project_type": "service_contract",
+  "reasons": [
+   "bid open"
+  ],
+  "reference": null,
+  "score": 20,
+  "sector": "other",
+  "single_trade": true,
+  "source_id": "opengov_email_alerts",
+  "source_name": "OpenGov bid alerts (Tampa, St. Pete, Pinellas County, Pinellas Schools)",
+  "source_url": "https://procurement.opengov.com",
+  "sqft": null,
+  "stage": "bid_open",
+  "tier": "excluded",
+  "title": "FY27-FY29 Stormwater Pipe Remove & Replace Work Order Contract",
+  "units": null,
+  "url": "https://url856.opengov.com/ls/click?upn=u001.5qmbCqwQOTPvopPQAW5qNvHCEUBx86lrvxbKofnX-2B2SIhUXxxbNR4hvJurpx5Z-2Bl-2BB5tRwEjJhoYCjZjw8x4y7lK-2BYUA-2FWyXfbyMC9ZUm3Q-3DwXCS_v5tiE2AyTGCtabgkOS4xkHElxwtXTwQ3qJuN-2B-2FPcPhn6uDQMwo5KlcxDVvCKsjN6jUeqFC-2BuPJUNcsLB4Y1oYBZLqw99095ksXcYkYPYxtYqIOlWoarzlxouG90DDRQBvwELr8-2BJtlh6RQn1Xx6074T2WWExI-2B4ADBWBelaXAF-2BQB71wfsUUjpo-2B93iP8jOI0iZO32ITIdyNgqkLsaxBJfq-2F5N7egerzcMGJySt4ZWC1JyBvGRePK2y9igKookdR-2FUG4vGiqLS0Nn-2FoyBWym-2FKniGVjX2by2S19D5Y8PP97-2F8nOJ5KfuovLLFOHpamLVVPWtbo7z-2BCoYbpdZuIH-2BlH4DzYoTFghnc7j-2BakzqKEpIl1UJ5pu-2B6TJXbPESxG-2FUDbwLEHDJ92zbSgxzkLsKXILnXEHT7C9XSarFPUx8i7qJnmFbWq8IosqN8vJVqE-2B-2FxEZuRi-2BKPlueCqnQW9tLutNxiJYjv4xALjU-2FzYw6mloI36KYCXv12un3lZQdiiZucM18-2FkOfx4zjk7jGVFtC13LjiWha8h0cfRHMZ2F4KAZE82M3Ful-2FPsF-2BD6ZqzFOF",
   "value_is_estimate": false,
   "zip": null
  },
@@ -142,6 +382,52 @@
   "value_is_estimate": false,
   "zip": null
  },
+ "1de9de308b55": {
+  "address": "7600 138th Street North",
+  "applicant": "Brad Grossman and Kristen Grossman, through Clay Gilman, Macfarlane Ferguson & McMullen",
+  "category": "planning",
+  "city": "unincorporated Seminole",
+  "county": "Pinellas",
+  "description": "Rezone about 1.61 acres from R-E, Residential Estate to R-2, Single Family Residential.",
+  "design_team": null,
+  "due_date": null,
+  "est_value": null,
+  "excluded_because": [],
+  "first_seen": "2026-12-07",
+  "flags": [],
+  "hearing_date": "2026-12-09",
+  "history": [
+   {
+    "date": "2026-12-07",
+    "source": "Pinellas County Local Planning Agency",
+    "stage": "planning"
+   }
+  ],
+  "is_public_bid": false,
+  "key": "1de9de308b55",
+  "last_seen": "2026-12-07",
+  "new_construction": null,
+  "owner": "Brad Grossman and Kristen Grossman",
+  "project_type": "other",
+  "reasons": [
+   "planning"
+  ],
+  "reference": "ZON-26-07",
+  "score": 25,
+  "sector": "residential",
+  "single_trade": false,
+  "source_id": "pinellas_lpa",
+  "source_name": "Pinellas County Local Planning Agency",
+  "source_url": "https://pinellas.gov/wp-content/uploads/2026/12/REVISED-LPA-Agenda_December-9-2026_final_ms_clean.pdf",
+  "sqft": null,
+  "stage": "planning",
+  "tier": "low",
+  "title": "ZON-26-07 Grossman Rezoning",
+  "units": null,
+  "url": "https://pinellas.gov/wp-content/uploads/2026/12/REVISED-LPA-Agenda_December-9-2026_final_ms_clean.pdf",
+  "value_is_estimate": false,
+  "zip": null
+ },
  "21e812fe3f8e": {
   "address": "2577 Keystone Rd",
   "applicant": "Al Rahman, Inc.",
@@ -187,6 +473,54 @@
   "title": "Keystone Rd Future Land Use Map Amendment (RR to I)",
   "units": null,
   "url": "https://pinellas.gov/wp-content/uploads/2026/04/LPA-Agenda_May-13-2026_final_ms_clean.pdf",
+  "value_is_estimate": false,
+  "zip": null
+ },
+ "2391c8d572ad": {
+  "address": "341 Bay Street",
+  "applicant": "Matt Sylverain, Gulf Coast Consulting, Inc.",
+  "category": "planning",
+  "city": "Ozona",
+  "county": "Pinellas",
+  "description": "Two variances for relocating a historic community assembly building: a 14-foot front setback to the northern property line where 20 feet is required, and a 6.5-foot setback for an exterior unenclosed wooden stairway where 4 feet is permitted, on R-4 zoned property.",
+  "design_team": "Matt Sylverain, Gulf Coast Consulting, Inc.",
+  "due_date": null,
+  "est_value": null,
+  "excluded_because": [
+   "not commercial or residential building work"
+  ],
+  "first_seen": "2026-12-07",
+  "flags": [],
+  "hearing_date": "2026-07-01",
+  "history": [
+   {
+    "date": "2026-12-07",
+    "source": "Pinellas County Board of Adjustment and Appeals",
+    "stage": "variance"
+   }
+  ],
+  "is_public_bid": false,
+  "key": "2391c8d572ad",
+  "last_seen": "2026-12-07",
+  "new_construction": false,
+  "owner": "Ozona Village Improvement Society, Inc.",
+  "project_type": "other",
+  "reasons": [
+   "variance"
+  ],
+  "reference": "VAR-26-09",
+  "score": 10,
+  "sector": "other",
+  "single_trade": false,
+  "source_id": "pinellas_boaa",
+  "source_name": "Pinellas County Board of Adjustment and Appeals",
+  "source_url": "https://pinellas.gov/wp-content/uploads/2026/06/BOAA-Agenda_July-1-2026_ms_final_clean.pdf",
+  "sqft": null,
+  "stage": "variance",
+  "tier": "excluded",
+  "title": "VAR-26-09 Historic building relocation and exterior stairway variances, 341 Bay Street",
+  "units": null,
+  "url": "https://pinellas.gov/wp-content/uploads/2026/06/BOAA-Agenda_July-1-2026_ms_final_clean.pdf",
   "value_is_estimate": false,
   "zip": null
  },
@@ -244,7 +578,7 @@
   "category": "bids",
   "city": null,
   "county": "Hillsborough",
-  "description": "Progressive Design-Build qualifications for a new administration building, new O&M facility, two rural roadways from Citrus Park Drive, and an electrical feeder to the Fawn Ridge WTP.",
+  "description": "Qualification proposals from progressive design-build teams for pre-construction and construction of a new administration building, a new O&M facility, two rural roadways from Citrus Park Drive, and an electrical feeder to Fawn Ridge WTP.",
   "design_team": null,
   "due_date": null,
   "est_value": 36000000.0,
@@ -263,10 +597,10 @@
   ],
   "is_public_bid": true,
   "key": "2b8f840c9bf8",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "new_construction": true,
   "owner": "Hillsborough County Capital Projects",
-  "project_type": "municipal_building",
+  "project_type": "other",
   "reasons": [
    "rfq"
   ],
@@ -476,6 +810,54 @@
   "value_is_estimate": false,
   "zip": null
  },
+ "3653943be361": {
+  "address": null,
+  "applicant": null,
+  "category": "bids",
+  "city": null,
+  "county": "Pinellas",
+  "description": "City of Largo is soliciting Construction Manager at Risk qualifications for recapitalization of Fire Station No. 42.",
+  "design_team": null,
+  "due_date": "2027-01-19",
+  "est_value": null,
+  "excluded_because": [],
+  "first_seen": "2026-12-07",
+  "flags": [
+   "value unknown"
+  ],
+  "hearing_date": null,
+  "history": [
+   {
+    "date": "2026-12-07",
+    "source": "City of Largo bids",
+    "stage": "rfq"
+   }
+  ],
+  "is_public_bid": true,
+  "key": "3653943be361",
+  "last_seen": "2026-12-07",
+  "new_construction": false,
+  "owner": "City of Largo",
+  "project_type": "renovation",
+  "reasons": [
+   "rfq"
+  ],
+  "reference": "27-Q-880 (Project No. 0000842)",
+  "score": 20,
+  "sector": "commercial",
+  "single_trade": false,
+  "source_id": "largo_bids",
+  "source_name": "City of Largo bids",
+  "source_url": "https://vendors.planetbids.com/portal/84253/bo/bo-search",
+  "sqft": null,
+  "stage": "rfq",
+  "tier": "watch",
+  "title": "CMAR Services Fire Station No. 42 Recapitalization Project",
+  "units": null,
+  "url": "https://vendors.planetbids.com/portal/84253/bo/bo-search",
+  "value_is_estimate": false,
+  "zip": null
+ },
  "37053c388485": {
   "address": "1155 Lake Avenue SE",
   "applicant": "Brian Aungst, Jr., Macfarlane, Ferguson & McMullen, P.A.",
@@ -530,7 +912,7 @@
   "category": "bids",
   "city": "Largo",
   "county": "Pinellas",
-  "description": "City of Largo solicitation for NELAC certified analytical laboratory services.",
+  "description": "City of Largo is soliciting proposals for NELAC certified analytical laboratory services.",
   "design_team": null,
   "due_date": "2026-12-07",
   "est_value": null,
@@ -549,7 +931,7 @@
   ],
   "is_public_bid": true,
   "key": "3753587ec2ab",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "new_construction": null,
   "owner": "City of Largo",
   "project_type": "service_contract",
@@ -578,7 +960,7 @@
   "category": "bids",
   "city": "Tampa",
   "county": "Hillsborough",
-  "description": "Resiliency and reliability improvements at the Lake Eckles, Penalty, Poinsettia and York pump stations under Contract C.",
+  "description": "Resiliency and reliability improvements at the Lake Eckles, Penalty Lake, Poinsettia and York pump stations under Contract C.",
   "design_team": null,
   "due_date": "2026-10-27",
   "est_value": null,
@@ -597,8 +979,8 @@
   ],
   "is_public_bid": true,
   "key": "396813849414",
-  "last_seen": "2026-11-30",
-  "new_construction": null,
+  "last_seen": "2026-12-07",
+  "new_construction": false,
   "owner": "City of Tampa",
   "project_type": "site_civil",
   "reasons": [
@@ -617,6 +999,102 @@
   "title": "Pump Station Resiliency and Reliability Improvements Contract C",
   "units": null,
   "url": "https://www.tampa.gov/construction-bid/26-c-00040-pump-station-resiliency-and-reliability-improvements-contract-c",
+  "value_is_estimate": false,
+  "zip": null
+ },
+ "3ba04b2dd703": {
+  "address": "3655 Keller Circle",
+  "applicant": "Pinellas County (through Ivan Tamayo Arteaga and Anthony Trant)",
+  "category": "planning",
+  "city": "East Lake Tarpon",
+  "county": "Pinellas",
+  "description": "Type 2 Use approval to allow a government building (emergency operations center) in an R-A-W zone.",
+  "design_team": "Ivan Tamayo Arteaga and Anthony Trant, Stantec, Inc.",
+  "due_date": null,
+  "est_value": null,
+  "excluded_because": [
+   "not commercial or residential building work"
+  ],
+  "first_seen": "2026-12-07",
+  "flags": [],
+  "hearing_date": "2026-07-01",
+  "history": [
+   {
+    "date": "2026-12-07",
+    "source": "Pinellas County Board of Adjustment and Appeals",
+    "stage": "planning"
+   }
+  ],
+  "is_public_bid": false,
+  "key": "3ba04b2dd703",
+  "last_seen": "2026-12-07",
+  "new_construction": null,
+  "owner": "Pinellas County",
+  "project_type": "municipal_building",
+  "reasons": [
+   "planning"
+  ],
+  "reference": "TY2-26-02",
+  "score": 25,
+  "sector": "other",
+  "single_trade": false,
+  "source_id": "pinellas_boaa",
+  "source_name": "Pinellas County Board of Adjustment and Appeals",
+  "source_url": "https://pinellas.gov/wp-content/uploads/2026/06/BOAA-Agenda_July-1-2026_ms_final_clean.pdf",
+  "sqft": null,
+  "stage": "planning",
+  "tier": "excluded",
+  "title": "TY2-26-02 Emergency operations center Type 2 use, 3655 Keller Circle",
+  "units": null,
+  "url": "https://pinellas.gov/wp-content/uploads/2026/06/BOAA-Agenda_July-1-2026_ms_final_clean.pdf",
+  "value_is_estimate": false,
+  "zip": null
+ },
+ "3c4ca1da9e92": {
+  "address": null,
+  "applicant": null,
+  "category": "bids",
+  "city": "Tampa",
+  "county": "Pinellas",
+  "description": "City of Tampa solicitation for paint supplies for use by various city departments.",
+  "design_team": null,
+  "due_date": null,
+  "est_value": null,
+  "excluded_because": [
+   "not commercial or residential building work"
+  ],
+  "first_seen": "2026-12-07",
+  "flags": [],
+  "hearing_date": null,
+  "history": [
+   {
+    "date": "2026-12-07",
+    "source": "OpenGov bid alerts (Tampa, St. Pete, Pinellas County, Pinellas Schools)",
+    "stage": "bid_open"
+   }
+  ],
+  "is_public_bid": true,
+  "key": "3c4ca1da9e92",
+  "last_seen": "2026-12-07",
+  "new_construction": null,
+  "owner": "City of Tampa",
+  "project_type": "supply",
+  "reasons": [
+   "bid open"
+  ],
+  "reference": null,
+  "score": 20,
+  "sector": "other",
+  "single_trade": null,
+  "source_id": "opengov_email_alerts",
+  "source_name": "OpenGov bid alerts (Tampa, St. Pete, Pinellas County, Pinellas Schools)",
+  "source_url": "https://procurement.opengov.com",
+  "sqft": null,
+  "stage": "bid_open",
+  "tier": "excluded",
+  "title": "Inventory Paint Supplies",
+  "units": null,
+  "url": "https://url856.opengov.com/ls/click?upn=u001.5qmbCqwQOTPvopPQAW5qNvHCEUBx86lrvxbKofnX-2B2TQvxzlH-2BQOzPtXLpFRN5AUNDFGnNpDQdUJNIKm67ViOSEzq6VyJyPRty1EH5u9JWQ-3DRoh-_v5tiE2AyTGCtabgkOS4xkHElxwtXTwQ3qJuN-2B-2FPcPhn6uDQMwo5KlcxDVvCKsjN6jUeqFC-2BuPJUNcsLB4Y1oYBZLqw99095ksXcYkYPYxtYqIOlWoarzlxouG90DDRQBxhteXxhct1Ff6LOVYlUVMGnJrL-2FH4LJs0xNyk-2F8RmAvyLPFLBqiXraF3L6HwaSqcrvq73BeB77TTfIVIfqKqZdU-2B9gQCBxaroF9D3zO30-2FcLm-2FEQv4NRDQu6jFc0YRQh1E5sqYxxzisS-2F-2BtfqHK1kil4f909yWAAxXlRGVRd4XmLUIH5F4zhZkeh5YISgddhvij-2BeN0Yf9B4pytDKUVRljG2fzVSbTrPfVwiFRSEK4BilEJYcM9HArsa29FfDm6t5KN2ydXZCN27BIxKxdoqpLgE3vZZbRrhtn1pmmv4nvkeaYeej0BKbV4y08L93sNB4NBxggG6Tm-2FbDVNpj9gWrx3j1gWdqNK8VSOfaM3sJVX33MBPD-2Fdo-2BuHjrGcllflZ",
   "value_is_estimate": false,
   "zip": null
  },
@@ -714,6 +1192,54 @@
   "value_is_estimate": false,
   "zip": null
  },
+ "451b41fdaa36": {
+  "address": "3175 Belcher Road",
+  "applicant": "Luis Kortright, Colliers Assisted Living, through Gerardo Ortega, Lowndes, Drosdick, Doster, Kantor & Reed, P.A.",
+  "category": "planning",
+  "city": "unincorporated Dunedin",
+  "county": "Pinellas",
+  "description": "Amend the Future Land Use designation of about 1.94 acres from Residential Urban to Institutional to support a 70-bed assisted living facility.",
+  "design_team": null,
+  "due_date": null,
+  "est_value": null,
+  "excluded_because": [],
+  "first_seen": "2026-12-07",
+  "flags": [
+   "value unknown"
+  ],
+  "hearing_date": "2026-12-09",
+  "history": [
+   {
+    "date": "2026-12-07",
+    "source": "Pinellas County Local Planning Agency",
+    "stage": "planning"
+   }
+  ],
+  "is_public_bid": false,
+  "key": "451b41fdaa36",
+  "last_seen": "2026-12-07",
+  "new_construction": null,
+  "owner": null,
+  "project_type": "other",
+  "reasons": [
+   "planning"
+  ],
+  "reference": "FLU-26-03",
+  "score": 25,
+  "sector": "commercial",
+  "single_trade": false,
+  "source_id": "pinellas_lpa",
+  "source_name": "Pinellas County Local Planning Agency",
+  "source_url": "https://pinellas.gov/wp-content/uploads/2026/12/REVISED-LPA-Agenda_December-9-2026_final_ms_clean.pdf",
+  "sqft": null,
+  "stage": "planning",
+  "tier": "watch",
+  "title": "FLU-26-03 Belcher Road Future Land Use Map Amendment",
+  "units": null,
+  "url": "https://pinellas.gov/wp-content/uploads/2026/12/REVISED-LPA-Agenda_December-9-2026_final_ms_clean.pdf",
+  "value_is_estimate": false,
+  "zip": null
+ },
  "456f354b0d56": {
   "address": null,
   "applicant": null,
@@ -768,7 +1294,7 @@
   "category": "bids",
   "city": "Tampa",
   "county": "Hillsborough",
-  "description": "Concrete services for City of Tampa Parks and Recreation facilities, bid by the City.",
+  "description": "Concrete services for the Parks and Recreation Department, with standard details included in the bid documents.",
   "design_team": null,
   "due_date": "2027-01-05",
   "est_value": null,
@@ -787,7 +1313,7 @@
   ],
   "is_public_bid": true,
   "key": "49e7e720c3ec",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "new_construction": null,
   "owner": "City of Tampa",
   "project_type": "service_contract",
@@ -858,6 +1384,54 @@
   "value_is_estimate": false,
   "zip": null
  },
+ "5831f7dd22d9": {
+  "address": "186 Hidden Brook Drive",
+  "applicant": "Jeffrey Brown through Andrew Strong, Yoquese, LLC.",
+  "category": "planning",
+  "city": "Palm Harbor",
+  "county": "Pinellas",
+  "description": "Type-2 Use application to allow construction of 5 single-family detached homes on individual lots in an RM (Residential Multifamily) zoning district.",
+  "design_team": null,
+  "due_date": null,
+  "est_value": null,
+  "excluded_because": [
+   "excluded type: production subdivision"
+  ],
+  "first_seen": "2026-12-07",
+  "flags": [],
+  "hearing_date": "2026-08-05",
+  "history": [
+   {
+    "date": "2026-12-07",
+    "source": "Pinellas County Board of Adjustment and Appeals",
+    "stage": "planning"
+   }
+  ],
+  "is_public_bid": false,
+  "key": "5831f7dd22d9",
+  "last_seen": "2026-12-07",
+  "new_construction": true,
+  "owner": null,
+  "project_type": "production_subdivision",
+  "reasons": [
+   "planning"
+  ],
+  "reference": "TY2-26-04",
+  "score": 25,
+  "sector": "residential",
+  "single_trade": false,
+  "source_id": "pinellas_boaa",
+  "source_name": "Pinellas County Board of Adjustment and Appeals",
+  "source_url": "https://pinellas.gov/wp-content/uploads/2026/08/BOAA-Agenda_August-5-2026_ms_final.pdf",
+  "sqft": null,
+  "stage": "planning",
+  "tier": "excluded",
+  "title": "Type-2 Use for 5 Single-Family Homes at 186 Hidden Brook Drive",
+  "units": 5,
+  "url": "https://pinellas.gov/wp-content/uploads/2026/08/BOAA-Agenda_August-5-2026_ms_final.pdf",
+  "value_is_estimate": false,
+  "zip": null
+ },
  "59d792c62551": {
   "address": "11225 131st Street North",
   "applicant": "Mark Asaro, Precision Builders of Pinellas",
@@ -904,13 +1478,109 @@
   "value_is_estimate": false,
   "zip": null
  },
+ "5a9bbf76c4e2": {
+  "address": null,
+  "applicant": null,
+  "category": "bids",
+  "city": null,
+  "county": "Hillsborough",
+  "description": "Competitive sealed bids for as-needed pumping, transportation, and disposal of leachate from the Southeast County Landfill over a three-year period.",
+  "design_team": null,
+  "due_date": null,
+  "est_value": 8820000.0,
+  "excluded_because": [
+   "not commercial or residential building work"
+  ],
+  "first_seen": "2026-12-07",
+  "flags": [],
+  "hearing_date": null,
+  "history": [
+   {
+    "date": "2026-12-07",
+    "source": "Hillsborough County upcoming procurements",
+    "stage": "bid_open"
+   }
+  ],
+  "is_public_bid": true,
+  "key": "5a9bbf76c4e2",
+  "last_seen": "2026-12-07",
+  "new_construction": false,
+  "owner": "Hillsborough County Board of County Commissioners",
+  "project_type": "service_contract",
+  "reasons": [
+   "bid open"
+  ],
+  "reference": null,
+  "score": 20,
+  "sector": "other",
+  "single_trade": false,
+  "source_id": "hillsborough_upcoming",
+  "source_name": "Hillsborough County upcoming procurements",
+  "source_url": "https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/notice-of-select-upcoming-procurements",
+  "sqft": null,
+  "stage": "bid_open",
+  "tier": "excluded",
+  "title": "Leachate Pumping, Transportation, and Disposal",
+  "units": null,
+  "url": "https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/notice-of-select-upcoming-procurements",
+  "value_is_estimate": false,
+  "zip": null
+ },
+ "5c20b3750dbc": {
+  "address": null,
+  "applicant": null,
+  "category": "bids",
+  "city": "St. Petersburg",
+  "county": "Pinellas",
+  "description": "City of St. Petersburg is seeking qualified contractors for continuing building construction services across three work categories: new construction, interior/exterior renovation and rehabilitation, and roofing replacement and/or waterproofing, with projects at various City-wide locations and possible FDOT/FHWA funding.",
+  "design_team": null,
+  "due_date": null,
+  "est_value": null,
+  "excluded_because": [
+   "not commercial or residential building work"
+  ],
+  "first_seen": "2026-12-07",
+  "flags": [],
+  "hearing_date": null,
+  "history": [
+   {
+    "date": "2026-12-07",
+    "source": "OpenGov bid alerts (Tampa, St. Pete, Pinellas County, Pinellas Schools)",
+    "stage": "rfq"
+   }
+  ],
+  "is_public_bid": true,
+  "key": "5c20b3750dbc",
+  "last_seen": "2026-12-07",
+  "new_construction": true,
+  "owner": "City of St. Petersburg",
+  "project_type": "service_contract",
+  "reasons": [
+   "rfq"
+  ],
+  "reference": null,
+  "score": 20,
+  "sector": "other",
+  "single_trade": false,
+  "source_id": "opengov_email_alerts",
+  "source_name": "OpenGov bid alerts (Tampa, St. Pete, Pinellas County, Pinellas Schools)",
+  "source_url": "https://procurement.opengov.com",
+  "sqft": null,
+  "stage": "rfq",
+  "tier": "excluded",
+  "title": "Building Construction and Rehabilitation (Continuing Services, City-wide)",
+  "units": null,
+  "url": "https://url856.opengov.com/ls/click?upn=u001.5qmbCqwQOTPvopPQAW5qNvHCEUBx86lrvxbKofnX-2B2TKtAfS9n9sPysfXRJbffahvSOTgf54b0YV0-2BrnQb8GwWlIie-2FaZuDjCy3xkhdFnOk-3D60RF_v5tiE2AyTGCtabgkOS4xkHElxwtXTwQ3qJuN-2B-2FPcPhn6uDQMwo5KlcxDVvCKsjN6jUeqFC-2BuPJUNcsLB4Y1oYBZLqw99095ksXcYkYPYxtYqIOlWoarzlxouG90DDRQBisKRDVMhut1d730x0B0WaAKws-2BnPb1IDZDqVYBqDEmLsZMfrXXCe808qsX7D19x0CS61nkrS3OiOJsyrL-2F-2BpaEr5N9W2nUpj0mJE0660Bzj88jTVsL7mL4W-2BJe9icWbnErdeIkxWCRlaDuBVpn0xgJBudtZrv7QFHDY3mrA40-2FdWlrNYLHwTpH4W4yNLp5E4rHpAdbVgrmviwH3-2BTzYzZjd31mbCHsN0-2B8-2BfwqDB9-2F404Up7jDxmncFsakGIAroAclSE5pi43oP-2BCuYiONmnTV6qBn1KawhKd7hY0Iw1ftf3ltKldfjWmrabXk1BSZYXTfaPAMK3r-2FMdzb8G7-2BuBzm9Te-2Bk-2FvbdLTchJNMtS0GJ59KdJsH0ofgdbE2HQdxr2uB-2FgvnptPW51vnCyOm5ZXnr1kBEUsxbGK1vu3DUwe08-3D",
+  "value_is_estimate": false,
+  "zip": null
+ },
  "5df7af69b10f": {
   "address": null,
   "applicant": null,
   "category": "bids",
   "city": "Dunedin",
   "county": "Pinellas",
-  "description": "Repair of gabion structures at Jerry Branch, solicited by the City of Dunedin through an invitation to bid.",
+  "description": "Repair of gabion retaining structures at Jerry Branch, per City of Dunedin invitation to bid.",
   "design_team": null,
   "due_date": "2026-12-29",
   "est_value": null,
@@ -929,7 +1599,7 @@
   ],
   "is_public_bid": true,
   "key": "5df7af69b10f",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "new_construction": false,
   "owner": "City of Dunedin",
   "project_type": "site_civil",
@@ -1107,7 +1777,7 @@
   "category": "bids",
   "city": null,
   "county": "Hillsborough",
-  "description": "Five-year CMAR program for renewal, replacement, and installation of water mains, sewer mains, manholes, reclaimed water mains, force mains, and emergency repairs.",
+  "description": "CMAR qualification proposals for a five-year program to renew, replace, and install water, reclaimed water, and wastewater pipelines, manholes, and related horizontal assets, including emergency repairs.",
   "design_team": null,
   "due_date": null,
   "est_value": 255000000.0,
@@ -1126,10 +1796,10 @@
   ],
   "is_public_bid": true,
   "key": "67b5bd58bf7f",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "new_construction": null,
   "owner": "Hillsborough County Water Resources Department",
-  "project_type": "site_civil",
+  "project_type": "service_contract",
   "reasons": [
    "rfq"
   ],
@@ -1155,7 +1825,7 @@
   "category": "bids",
   "city": null,
   "county": "Hillsborough",
-  "description": "Disaster recovery contract for roadside ditch reshaping, side-drain installation and replacement, culvert work, and restoration of stormwater conveyance countywide.",
+  "description": "CDBG-DR funded contract for roadside ditch reshaping, side-drain installation and replacement, localized culvert work, and restoration of stormwater conveyance systems countywide.",
   "design_team": null,
   "due_date": null,
   "est_value": 2242800.0,
@@ -1174,10 +1844,10 @@
   ],
   "is_public_bid": true,
   "key": "69ae8e449800",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "new_construction": false,
   "owner": "Hillsborough County Engineering and Operations Department",
-  "project_type": "site_civil",
+  "project_type": "service_contract",
   "reasons": [
    "bid open"
   ],
@@ -1203,9 +1873,9 @@
   "category": "bids",
   "city": "Tampa",
   "county": "Hillsborough",
-  "description": "Replacement of the Lantana-Poinsettia stormwater pumping station, with genset, geotechnical, survey and tree disposition documents provided.",
+  "description": "Replacement of the Lantana-Poinsettia stormwater pumping station, including genset, geotechnical, topographic and tree disposition reports.",
   "design_team": null,
-  "due_date": "2026-12-08",
+  "due_date": "2026-12-15",
   "est_value": null,
   "excluded_because": [
    "not commercial or residential building work"
@@ -1222,7 +1892,7 @@
   ],
   "is_public_bid": true,
   "key": "6b0b8ce20d64",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "new_construction": null,
   "owner": "City of Tampa",
   "project_type": "site_civil",
@@ -1246,12 +1916,12 @@
   "zip": null
  },
  "6c0ae86c102e": {
-  "address": null,
+  "address": "2700 Maritime Boulevard",
   "applicant": null,
   "category": "bids",
   "city": "Tampa",
   "county": "Hillsborough",
-  "description": "Modifications to the TECO Building at the Howard F. Curren Advanced Wastewater Treatment Plant, with a prebid site visit held at the plant.",
+  "description": "Modification of the TECO Building at the Howard F. Curren Advanced Wastewater Treatment Plant.",
   "design_team": null,
   "due_date": "2026-10-27",
   "est_value": null,
@@ -1270,7 +1940,7 @@
   ],
   "is_public_bid": true,
   "key": "6c0ae86c102e",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "new_construction": false,
   "owner": "City of Tampa",
   "project_type": "renovation",
@@ -1291,10 +1961,10 @@
   "units": null,
   "url": "https://www.tampa.gov/construction-bid/25-c-00011-howard-f-curren-advanced-wastewater-treatment-plant-teco-building",
   "value_is_estimate": false,
-  "zip": null
+  "zip": "33605"
  },
  "8320f1136756": {
-  "address": null,
+  "address": "2700 Maritime Boulevard",
   "applicant": null,
   "category": "bids",
   "city": "Tampa",
@@ -1318,7 +1988,7 @@
   ],
   "is_public_bid": true,
   "key": "8320f1136756",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "new_construction": true,
   "owner": "City of Tampa",
   "project_type": "site_civil",
@@ -1339,7 +2009,7 @@
   "units": null,
   "url": "https://www.tampa.gov/construction-bid/26-c-00029-howard-f-curren-awtp-aquifer-recharge-wells-construction",
   "value_is_estimate": false,
-  "zip": null
+  "zip": "33605"
  },
  "83fb5fbb9c6b": {
   "address": null,
@@ -1347,9 +2017,9 @@
   "category": "bids",
   "city": "Dunedin",
   "county": "Pinellas",
-  "description": "LED lighting retrofit at the Dunedin library, solicited by the City of Dunedin through an invitation to bid.",
+  "description": "LED lighting retrofit at the City of Dunedin library, per City of Dunedin invitation to bid.",
   "design_team": null,
-  "due_date": "2026-12-07",
+  "due_date": "2026-12-23",
   "est_value": null,
   "excluded_because": [
    "not commercial or residential building work"
@@ -1366,7 +2036,7 @@
   ],
   "is_public_bid": true,
   "key": "83fb5fbb9c6b",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "new_construction": false,
   "owner": "City of Dunedin",
   "project_type": "renovation",
@@ -1588,7 +2258,7 @@
   "category": "bids",
   "city": null,
   "county": "Hillsborough",
-  "description": "Repair of water mains, gravity sewer mains, manholes, reclaimed water mains, force mains, and miscellaneous repairs at various water, reclaimed water, and wastewater facilities and pumping stations.",
+  "description": "Qualified contractor to repair water mains, gravity sewer mains, manholes, reclaimed water mains, wastewater force mains, and miscellaneous repairs or modifications at various water, reclaimed water, and wastewater facilities and pumping stations.",
   "design_team": null,
   "due_date": null,
   "est_value": 9060000.0,
@@ -1607,7 +2277,7 @@
   ],
   "is_public_bid": true,
   "key": "92fabeb1d280",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "new_construction": false,
   "owner": "Hillsborough County Facilities Management and Real Estate Services Department",
   "project_type": "service_contract",
@@ -1728,13 +2398,107 @@
   "value_is_estimate": true,
   "zip": null
  },
+ "95cc3e43ef09": {
+  "address": "3175 Belcher Road",
+  "applicant": "Luis Kortright, Colliers Assisted Living, through Gerardo Ortega, Lowndes, Drosdick, Doster, Kantor & Reed, P.A.",
+  "category": "planning",
+  "city": "unincorporated Dunedin",
+  "county": "Pinellas",
+  "description": "Development Agreement limiting the site to a 70-bed assisted living facility, restricting footprint, height and additional structures, and terminating a 1999 deed restriction that allowed 43 beds.",
+  "design_team": null,
+  "due_date": null,
+  "est_value": null,
+  "excluded_because": [],
+  "first_seen": "2026-12-07",
+  "flags": [
+   "value unknown"
+  ],
+  "hearing_date": "2026-12-09",
+  "history": [
+   {
+    "date": "2026-12-07",
+    "source": "Pinellas County Local Planning Agency",
+    "stage": "planning"
+   }
+  ],
+  "is_public_bid": false,
+  "key": "95cc3e43ef09",
+  "last_seen": "2026-12-07",
+  "new_construction": null,
+  "owner": null,
+  "project_type": "other",
+  "reasons": [
+   "planning"
+  ],
+  "reference": "DA-26-03",
+  "score": 25,
+  "sector": "commercial",
+  "single_trade": false,
+  "source_id": "pinellas_lpa",
+  "source_name": "Pinellas County Local Planning Agency",
+  "source_url": "https://pinellas.gov/wp-content/uploads/2026/12/REVISED-LPA-Agenda_December-9-2026_final_ms_clean.pdf",
+  "sqft": null,
+  "stage": "planning",
+  "tier": "watch",
+  "title": "DA-26-03 Belcher Road Development Agreement",
+  "units": null,
+  "url": "https://pinellas.gov/wp-content/uploads/2026/12/REVISED-LPA-Agenda_December-9-2026_final_ms_clean.pdf",
+  "value_is_estimate": false,
+  "zip": null
+ },
+ "99f987d35cd7": {
+  "address": "2941 Abbey Lake Road",
+  "applicant": "Shirley Bragdon (Sandra Smith, Representative)",
+  "category": "planning",
+  "city": "Clearwater",
+  "county": "Pinellas",
+  "description": "Proposed rezoning of approximately 2.50 acres from R-A, Residential Agriculture, to R-R, Rural Residential, heard by the Local Planning Agency on April 8, 2026.",
+  "design_team": null,
+  "due_date": null,
+  "est_value": null,
+  "excluded_because": [],
+  "first_seen": "2026-12-07",
+  "flags": [],
+  "hearing_date": "2026-04-08",
+  "history": [
+   {
+    "date": "2026-12-07",
+    "source": "Pinellas County Local Planning Agency",
+    "stage": "planning"
+   }
+  ],
+  "is_public_bid": false,
+  "key": "99f987d35cd7",
+  "last_seen": "2026-12-07",
+  "new_construction": null,
+  "owner": null,
+  "project_type": "other",
+  "reasons": [
+   "planning"
+  ],
+  "reference": "ZON-26-02",
+  "score": 25,
+  "sector": "residential",
+  "single_trade": false,
+  "source_id": "pinellas_lpa",
+  "source_name": "Pinellas County Local Planning Agency",
+  "source_url": "https://pinellas.gov/wp-content/uploads/2026/03/LPA-Agenda_April-8-2026_final_ms_clean.pdf",
+  "sqft": null,
+  "stage": "planning",
+  "tier": "low",
+  "title": "ZON-26-02 Abbey Lake Road Zoning Atlas Amendment",
+  "units": null,
+  "url": "https://pinellas.gov/wp-content/uploads/2026/03/LPA-Agenda_April-8-2026_final_ms_clean.pdf",
+  "value_is_estimate": false,
+  "zip": null
+ },
  "a95137908489": {
   "address": null,
   "applicant": null,
   "category": "bids",
   "city": "Tampa",
   "county": "Hillsborough",
-  "description": "Replacement of the force main serving the Gunlock Pump Station.",
+  "description": "Replacement of the force main at the Gunlock Pump Station.",
   "design_team": null,
   "due_date": "2026-11-17",
   "est_value": null,
@@ -1753,7 +2517,7 @@
   ],
   "is_public_bid": true,
   "key": "a95137908489",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "new_construction": null,
   "owner": "City of Tampa",
   "project_type": "site_civil",
@@ -1830,7 +2594,7 @@
   "category": "bids",
   "city": null,
   "county": "Hillsborough",
-  "description": "Competitive sealed bids for complex industrial repairs, rehabilitation, and related work at various Water Resources Department facilities.",
+  "description": "Competitive sealed bids for complex industrial repairs, rehabilitation, and related works at various Water Resources Department facilities.",
   "design_team": null,
   "due_date": null,
   "est_value": 9015000.0,
@@ -1849,9 +2613,9 @@
   ],
   "is_public_bid": true,
   "key": "b19ee0c6ee58",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "new_construction": false,
-  "owner": "Hillsborough County Water Resources Department",
+  "owner": "Hillsborough County Board of County Commissioners",
   "project_type": "service_contract",
   "reasons": [
    "bid open"
@@ -1869,6 +2633,107 @@
   "title": "Water and Wastewater Facilities Repair and Renovations (R3M)",
   "units": null,
   "url": "https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/notice-of-select-upcoming-procurements",
+  "value_is_estimate": false,
+  "zip": null
+ },
+ "b544f31d196a": {
+  "address": null,
+  "applicant": null,
+  "category": "bids",
+  "city": "Tampa",
+  "county": "Pinellas",
+  "description": "City of Tampa is soliciting proposals for a PCI-compliant enterprise payment processing solution covering utility billing (Cayenta) and permitting, code enforcement and business tax payments (Accela).",
+  "design_team": null,
+  "due_date": null,
+  "est_value": null,
+  "excluded_because": [
+   "not commercial or residential building work"
+  ],
+  "first_seen": "2026-12-07",
+  "flags": [],
+  "hearing_date": null,
+  "history": [
+   {
+    "date": "2026-12-07",
+    "source": "OpenGov bid alerts (Tampa, St. Pete, Pinellas County, Pinellas Schools)",
+    "stage": "bid_open"
+   },
+   {
+    "date": "2026-12-07",
+    "source": "OpenGov bid alerts (Tampa, St. Pete, Pinellas County, Pinellas Schools)",
+    "stage": "rfq"
+   }
+  ],
+  "is_public_bid": true,
+  "key": "b544f31d196a",
+  "last_seen": "2026-12-07",
+  "new_construction": null,
+  "owner": "City of Tampa",
+  "project_type": "service_contract",
+  "reasons": [
+   "bid open"
+  ],
+  "reference": null,
+  "score": 20,
+  "sector": "other",
+  "single_trade": false,
+  "source_id": "opengov_email_alerts",
+  "source_name": "OpenGov bid alerts (Tampa, St. Pete, Pinellas County, Pinellas Schools)",
+  "source_url": "https://procurement.opengov.com",
+  "sqft": null,
+  "stage": "bid_open",
+  "tier": "excluded",
+  "title": "Enterprise Payment Processing",
+  "units": null,
+  "url": "https://url856.opengov.com/ls/click?upn=u001.5qmbCqwQOTPvopPQAW5qNvHCEUBx86lrvxbKofnX-2B2TQvxzlH-2BQOzPtXLpFRN5AUNDFGnNpDQdUJNIKm67ViOSuCy9YS1zxJ0DK5iyR1JYs-3Duz7B_v5tiE2AyTGCtabgkOS4xkHElxwtXTwQ3qJuN-2B-2FPcPhn6uDQMwo5KlcxDVvCKsjN6jUeqFC-2BuPJUNcsLB4Y1oYBZLqw99095ksXcYkYPYxtYqIOlWoarzlxouG90DDRQBxhteXxhct1Ff6LOVYlUVMMo-2F2S2Eye1KXeZvebKuCNNz7OehdRqqk5F0rQ-2Ff3bCnLMZw7yZ17GoK0J1NhcKCleUxTtW5RdOTiwXX6c2vQABSq7NyUYOjuht9GGo3T0YtLD9M4GdnEDFvNQvALHHnOLyAK4Nqw5Qs682KZu9OOSiKbNZKh7tjsBuE4G9g274Jj8-2B-2FkBuMk-2FgQGFQ-2BlxKObvjWr-2BDXloeEI2amwrKkXGubEYo15AaMU3kfzmvlNwRLPl7d5Nc-2Fy1CuT-2FEwQqUvC7PCnksnEbSvgtfTf4f0ZoKz-2FpKgxRuJt7MgO-2FfTxT8pKOweT98p0dN-2FLfOVZHiYYc9JIp0G1MdF9Ym96FPoJCIK1fU6ZOaLwInUt-2BCx70qzH2sI1caiamR-2FyLzLtVAWqQ-3D-3D",
+  "value_is_estimate": false,
+  "zip": null
+ },
+ "b5eca01b2e1d": {
+  "address": null,
+  "applicant": null,
+  "category": "bids",
+  "city": "Largo",
+  "county": "Pinellas",
+  "description": "City of Largo is soliciting proposals for surface facilities improvements supporting the WWRF non-surface water effluent disposal project.",
+  "design_team": null,
+  "due_date": "2027-01-28",
+  "est_value": null,
+  "excluded_because": [
+   "not commercial or residential building work"
+  ],
+  "first_seen": "2026-12-07",
+  "flags": [],
+  "hearing_date": null,
+  "history": [
+   {
+    "date": "2026-12-07",
+    "source": "City of Largo bids",
+    "stage": "bid_open"
+   }
+  ],
+  "is_public_bid": true,
+  "key": "b5eca01b2e1d",
+  "last_seen": "2026-12-07",
+  "new_construction": null,
+  "owner": "City of Largo",
+  "project_type": "site_civil",
+  "reasons": [
+   "bid open"
+  ],
+  "reference": "26-P-829",
+  "score": 20,
+  "sector": "other",
+  "single_trade": false,
+  "source_id": "largo_bids",
+  "source_name": "City of Largo bids",
+  "source_url": "https://vendors.planetbids.com/portal/84253/bo/bo-search",
+  "sqft": null,
+  "stage": "bid_open",
+  "tier": "excluded",
+  "title": "Surface Facilities Improvements for the WWRF Non-Surface Water Effluent Disposal Project",
+  "units": null,
+  "url": "https://vendors.planetbids.com/portal/84253/bo/bo-search",
   "value_is_estimate": false,
   "zip": null
  },
@@ -1917,6 +2782,153 @@
   "title": "Carlouel Yacht Club Flexible Development (FLD2026-05010)",
   "units": null,
   "url": "https://legistar2.granicus.com/clearwater/meetings/2026/7/3223_A_Community_Development_Board_26-07-21_Meeting_Agenda.pdf",
+  "value_is_estimate": false,
+  "zip": null
+ },
+ "c1c5274b99af": {
+  "address": null,
+  "applicant": null,
+  "category": "bids",
+  "city": "Largo",
+  "county": "Pinellas",
+  "description": "City of Largo is soliciting bids for inflow and infiltration abatement in the Lift Station 25 service area under Clean Water Act No. 1 Priority.",
+  "design_team": null,
+  "due_date": "2027-01-21",
+  "est_value": null,
+  "excluded_because": [
+   "not commercial or residential building work"
+  ],
+  "first_seen": "2026-12-07",
+  "flags": [],
+  "hearing_date": null,
+  "history": [
+   {
+    "date": "2026-12-07",
+    "source": "City of Largo bids",
+    "stage": "bid_open"
+   }
+  ],
+  "is_public_bid": true,
+  "key": "c1c5274b99af",
+  "last_seen": "2026-12-07",
+  "new_construction": false,
+  "owner": "City of Largo",
+  "project_type": "site_civil",
+  "reasons": [
+   "bid open"
+  ],
+  "reference": "27-B-875",
+  "score": 20,
+  "sector": "other",
+  "single_trade": false,
+  "source_id": "largo_bids",
+  "source_name": "City of Largo bids",
+  "source_url": "https://vendors.planetbids.com/portal/84253/bo/bo-search",
+  "sqft": null,
+  "stage": "bid_open",
+  "tier": "excluded",
+  "title": "Clean Water Act No. 1 Priority Lift Station 25 Service Area Inflow and Infiltration Abatement",
+  "units": null,
+  "url": "https://vendors.planetbids.com/portal/84253/bo/bo-search",
+  "value_is_estimate": false,
+  "zip": null
+ },
+ "c463692a7536": {
+  "address": null,
+  "applicant": null,
+  "category": "bids",
+  "city": "Tampa",
+  "county": "Hillsborough",
+  "description": "Fabrication and installation of wayfinding and signage across multiple CRA districts, per the bid notice, specifications and design control documents.",
+  "design_team": null,
+  "due_date": "2026-01-12",
+  "est_value": null,
+  "excluded_because": [
+   "not commercial or residential building work"
+  ],
+  "first_seen": "2026-12-07",
+  "flags": [],
+  "hearing_date": null,
+  "history": [
+   {
+    "date": "2026-12-07",
+    "source": "City of Tampa construction project bids",
+    "stage": "bid_open"
+   }
+  ],
+  "is_public_bid": true,
+  "key": "c463692a7536",
+  "last_seen": "2026-12-07",
+  "new_construction": null,
+  "owner": "City of Tampa",
+  "project_type": "service_contract",
+  "reasons": [
+   "bid open"
+  ],
+  "reference": "26-C-00049",
+  "score": 20,
+  "sector": "other",
+  "single_trade": false,
+  "source_id": "tampa_construction_bids",
+  "source_name": "City of Tampa construction project bids",
+  "source_url": "https://www.tampa.gov/contract-administration/programs/construction-project-bidding",
+  "sqft": null,
+  "stage": "bid_open",
+  "tier": "excluded",
+  "title": "CRA Multi-District Wayfinding and Signage (Fabrication & Installation)",
+  "units": null,
+  "url": "https://www.tampa.gov/construction-bid/26-c-00049-cra-multi-district-wayfinding-and-signage-fabrication-installation",
+  "value_is_estimate": false,
+  "zip": null
+ },
+ "ce0be774cee7": {
+  "address": null,
+  "applicant": null,
+  "category": "bids",
+  "city": "Tampa",
+  "county": "Pinellas",
+  "description": "Repair of Weinman condenser water pumps (model 8l2-400p14g) at the Tampa Convention Center, including bearings, seals, and alignment.",
+  "design_team": null,
+  "due_date": null,
+  "est_value": null,
+  "excluded_because": [
+   "excluded type: service contract",
+   "single-trade work"
+  ],
+  "first_seen": "2026-12-07",
+  "flags": [
+   "value unknown"
+  ],
+  "hearing_date": null,
+  "history": [
+   {
+    "date": "2026-12-07",
+    "source": "OpenGov bid alerts (Tampa, St. Pete, Pinellas County, Pinellas Schools)",
+    "stage": "rfq"
+   }
+  ],
+  "is_public_bid": true,
+  "key": "ce0be774cee7",
+  "last_seen": "2026-12-07",
+  "new_construction": false,
+  "owner": "City of Tampa (Tampa Convention Center)",
+  "project_type": "service_contract",
+  "reasons": [
+   "rfq"
+  ],
+  "reference": null,
+  "score": 20,
+  "sector": "commercial",
+  "single_trade": true,
+  "source_id": "opengov_email_alerts",
+  "source_name": "OpenGov bid alerts (Tampa, St. Pete, Pinellas County, Pinellas Schools)",
+  "source_url": "https://procurement.opengov.com",
+  "sqft": null,
+  "stage": "rfq",
+  "tier": "excluded",
+  "title": "Condenser Water Pump Repair",
+  "units": null,
+  "url": "https://url856.opengov.com/ls/click?upn=u001.5qmbCqwQOTPvopPQAW5qNvHCEUBx86lrvxbKofnX-2B2TQvxzlH-2BQOzPtXLpFRN5AUNDFGnNpDQdUJNIKm67ViOdadngrAtoA4E4GRAri6DlE-3DsytI_v5tiE2AyTGCtabgkOS4xkHElxwtXTwQ3qJuN-2B-2FPcPhn6uDQMwo5KlcxDVvCKsjN6jUeqFC-2BuPJUNcsLB4Y1oYBZLqw99095ksXcYkYPYxtYqIOlWoarzlxouG90DDRQBxhteXxhct1Ff6LOVYlUVMHis7aaqcAYLEGBs93BJ4NOQFGIU-2FVS1GzRZUs1TXh8lOf3TI3j1aFVIusPBKTUTymx6g5iKQITKcEHxkGnLdzR90E35C9S27D53UH4Cwy3prMT9dG1MraNzdwbkL4ipmhVfIMOIFBiLhNlTzLsxJHXvK3CmObxmHMUyHiNWGgOsxoE8XqXwDW6BS63WxZvPPqMpw5TlR3-2FQT-2Bmqm8qQMjEq931ynE3KGfx0-2BdPCmQZpLtbkEpSXwsRKXbCVzGDzCbRxmwUd-2F0-2BztjB-2Ff8CZ-2BgFkaARpN2RmFU2JH4-2FTiOJdpF9RRh1C23GPE7o8-2FxXL6Rv0vFOIILzRJ8KV-2BzobIAxg6o-2Fv9krmufJSSiSa4E8y",
   "value_is_estimate": false,
   "zip": null
  },
@@ -2065,13 +3077,61 @@
   "value_is_estimate": false,
   "zip": null
  },
+ "dc4de4b7e2ba": {
+  "address": null,
+  "applicant": null,
+  "category": "bids",
+  "city": "St. Petersburg",
+  "county": "Pinellas",
+  "description": "City of St. Petersburg is soliciting proposals from qualified vendors to design, furnish, and deliver aerial fireworks displays for City celebrations, including permitting, safety planning, staffing, and on-site execution.",
+  "design_team": null,
+  "due_date": null,
+  "est_value": null,
+  "excluded_because": [
+   "not commercial or residential building work"
+  ],
+  "first_seen": "2026-12-07",
+  "flags": [],
+  "hearing_date": null,
+  "history": [
+   {
+    "date": "2026-12-07",
+    "source": "OpenGov bid alerts (Tampa, St. Pete, Pinellas County, Pinellas Schools)",
+    "stage": "bid_open"
+   }
+  ],
+  "is_public_bid": true,
+  "key": "dc4de4b7e2ba",
+  "last_seen": "2026-12-07",
+  "new_construction": null,
+  "owner": "City of St. Petersburg",
+  "project_type": "service_contract",
+  "reasons": [
+   "bid open"
+  ],
+  "reference": null,
+  "score": 20,
+  "sector": "other",
+  "single_trade": false,
+  "source_id": "opengov_email_alerts",
+  "source_name": "OpenGov bid alerts (Tampa, St. Pete, Pinellas County, Pinellas Schools)",
+  "source_url": "https://procurement.opengov.com",
+  "sqft": null,
+  "stage": "bid_open",
+  "tier": "excluded",
+  "title": "Fireworks Displays",
+  "units": null,
+  "url": "https://url856.opengov.com/ls/click?upn=u001.5qmbCqwQOTPvopPQAW5qNvHCEUBx86lrvxbKofnX-2B2TKtAfS9n9sPysfXRJbffahvSOTgf54b0YV0-2BrnQb8GwfKF1f-2BdJ0zW7xvG-2F5ggvEo-3DooaF_v5tiE2AyTGCtabgkOS4xkHElxwtXTwQ3qJuN-2B-2FPcPhn6uDQMwo5KlcxDVvCKsjN6jUeqFC-2BuPJUNcsLB4Y1oYBZLqw99095ksXcYkYPYxtYqIOlWoarzlxouG90DDRQBisKRDVMhut1d730x0B0WaBTG4tY5-2BsDxuCbQT46tUA6tRm4w738yZUVObD9-2FMb26AdnSDIASdh0q9pJNfucAeG4-2BFXb3p0iBWqPDILTbiKategQQVYdLrF-2F5rvhAKCqD9-2FX7VkVJOCirILbrzrl5v4oqaA7EommwV7qgEVgjMBVirIjAHbXiA4SOrfe-2BNJkr7ZYaUmIINFW5OmzIR1ifnir3n36WLP3pI48ooh33DEmBL-2Ff4lVut3DsuHpfEuWfql3fGNlebBsw5ZIwZcaLr5HkRI6InA9sKIti8sX-2Bo4ZFScvuL-2B8kU6FcujT-2BfY0LgL7ijxWGl5C9H34mbIRU55CNhWIZ7Bv3IH-2B90h7Ti8D8szj3eruRqmGoKAzZ2cnVN",
+  "value_is_estimate": false,
+  "zip": null
+ },
  "dc75e723865a": {
   "address": null,
   "applicant": null,
   "category": "bids",
   "city": "Tampa",
   "county": "Hillsborough",
-  "description": "Citywide sidewalk grinding work for FY27, bid by the City of Tampa.",
+  "description": "Annual sidewalk grinding work for FY27 under a City of Tampa bid.",
   "design_team": null,
   "due_date": "2027-01-05",
   "est_value": null,
@@ -2090,10 +3150,10 @@
   ],
   "is_public_bid": true,
   "key": "dc75e723865a",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "new_construction": false,
   "owner": "City of Tampa",
-  "project_type": "site_civil",
+  "project_type": "service_contract",
   "reasons": [
    "bid open"
   ],
@@ -2119,7 +3179,7 @@
   "category": "bids",
   "city": "Tampa",
   "county": "Hillsborough",
-  "description": "Citywide repair of wastewater collection systems for FY27, bid by the City of Tampa.",
+  "description": "Citywide repair of wastewater collection systems for FY27.",
   "design_team": null,
   "due_date": "2026-12-01",
   "est_value": null,
@@ -2138,7 +3198,7 @@
   ],
   "is_public_bid": true,
   "key": "dcc320b81d09",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "new_construction": false,
   "owner": "City of Tampa",
   "project_type": "site_civil",
@@ -2155,9 +3215,155 @@
   "sqft": null,
   "stage": "bid_open",
   "tier": "excluded",
-  "title": "Citywide Wastewater Collection Systems Repair FY27",
+  "title": "Citywide Wastewater Collection Systems Repair - FY27",
   "units": null,
   "url": "https://www.tampa.gov/construction-bid/27-c-00001-citywide-wastewater-collection-systems-repair-fy27",
+  "value_is_estimate": false,
+  "zip": null
+ },
+ "e34dd4774ef6": {
+  "address": "341 Bay Street",
+  "applicant": "Matt Sylverain, Gulf Coast Consulting, Inc.",
+  "category": "planning",
+  "city": "Ozona",
+  "county": "Pinellas",
+  "description": "Type 2 Use approval to relocate an existing historic community assembly building in an R-4 zone.",
+  "design_team": "Matt Sylverain, Gulf Coast Consulting, Inc.",
+  "due_date": null,
+  "est_value": null,
+  "excluded_because": [
+   "not commercial or residential building work"
+  ],
+  "first_seen": "2026-12-07",
+  "flags": [],
+  "hearing_date": "2026-07-01",
+  "history": [
+   {
+    "date": "2026-12-07",
+    "source": "Pinellas County Board of Adjustment and Appeals",
+    "stage": "planning"
+   }
+  ],
+  "is_public_bid": false,
+  "key": "e34dd4774ef6",
+  "last_seen": "2026-12-07",
+  "new_construction": false,
+  "owner": "Ozona Village Improvement Society, Inc.",
+  "project_type": "other",
+  "reasons": [
+   "planning"
+  ],
+  "reference": "TY2-26-03",
+  "score": 25,
+  "sector": "other",
+  "single_trade": false,
+  "source_id": "pinellas_boaa",
+  "source_name": "Pinellas County Board of Adjustment and Appeals",
+  "source_url": "https://pinellas.gov/wp-content/uploads/2026/06/BOAA-Agenda_July-1-2026_ms_final_clean.pdf",
+  "sqft": null,
+  "stage": "planning",
+  "tier": "excluded",
+  "title": "TY2-26-03 Relocation of historic community assembly building, 341 Bay Street",
+  "units": null,
+  "url": "https://pinellas.gov/wp-content/uploads/2026/06/BOAA-Agenda_July-1-2026_ms_final_clean.pdf",
+  "value_is_estimate": false,
+  "zip": null
+ },
+ "e6c1f4fd9528": {
+  "address": "1742 Wood Haven Street",
+  "applicant": "Joseph Knight, Lifetime Aluminum Products (through Jose Torres)",
+  "category": "planning",
+  "city": "Unincorporated Tarpon Springs",
+  "county": "Pinellas",
+  "description": "Variance to allow a screen enclosure with a 2.6-foot rear setback from the eastern property line where 5 feet is required, on RPD-zoned property.",
+  "design_team": null,
+  "due_date": null,
+  "est_value": null,
+  "excluded_because": [
+   "excluded type: addition",
+   "not new construction"
+  ],
+  "first_seen": "2026-12-07",
+  "flags": [],
+  "hearing_date": "2026-07-01",
+  "history": [
+   {
+    "date": "2026-12-07",
+    "source": "Pinellas County Board of Adjustment and Appeals",
+    "stage": "variance"
+   }
+  ],
+  "is_public_bid": false,
+  "key": "e6c1f4fd9528",
+  "last_seen": "2026-12-07",
+  "new_construction": false,
+  "owner": "Jose Torres",
+  "project_type": "addition",
+  "reasons": [
+   "variance"
+  ],
+  "reference": "VAR-26-07",
+  "score": 10,
+  "sector": "residential",
+  "single_trade": true,
+  "source_id": "pinellas_boaa",
+  "source_name": "Pinellas County Board of Adjustment and Appeals",
+  "source_url": "https://pinellas.gov/wp-content/uploads/2026/06/BOAA-Agenda_July-1-2026_ms_final_clean.pdf",
+  "sqft": null,
+  "stage": "variance",
+  "tier": "excluded",
+  "title": "VAR-26-07 Screen enclosure rear setback variance, 1742 Wood Haven Street",
+  "units": null,
+  "url": "https://pinellas.gov/wp-content/uploads/2026/06/BOAA-Agenda_July-1-2026_ms_final_clean.pdf",
+  "value_is_estimate": false,
+  "zip": null
+ },
+ "ee9540d92319": {
+  "address": "2609 Bentley Drive",
+  "applicant": "Craig Boyle, Boyle's Aluminum and Screening, LLC (through Sean Kane)",
+  "category": "planning",
+  "city": "Palm Harbor",
+  "county": "Pinellas",
+  "description": "Variance to allow a screen room with a composite roof and a 6.5-foot rear setback from the eastern property line where 10 feet is required, on RPD-zoned property.",
+  "design_team": null,
+  "due_date": null,
+  "est_value": null,
+  "excluded_because": [
+   "excluded type: addition",
+   "not new construction"
+  ],
+  "first_seen": "2026-12-07",
+  "flags": [],
+  "hearing_date": "2026-07-01",
+  "history": [
+   {
+    "date": "2026-12-07",
+    "source": "Pinellas County Board of Adjustment and Appeals",
+    "stage": "variance"
+   }
+  ],
+  "is_public_bid": false,
+  "key": "ee9540d92319",
+  "last_seen": "2026-12-07",
+  "new_construction": false,
+  "owner": "Sean Kane",
+  "project_type": "addition",
+  "reasons": [
+   "variance"
+  ],
+  "reference": "VAR-26-08",
+  "score": 10,
+  "sector": "residential",
+  "single_trade": true,
+  "source_id": "pinellas_boaa",
+  "source_name": "Pinellas County Board of Adjustment and Appeals",
+  "source_url": "https://pinellas.gov/wp-content/uploads/2026/06/BOAA-Agenda_July-1-2026_ms_final_clean.pdf",
+  "sqft": null,
+  "stage": "variance",
+  "tier": "excluded",
+  "title": "VAR-26-08 Screen room with composite roof rear setback variance, 2609 Bentley Drive",
+  "units": null,
+  "url": "https://pinellas.gov/wp-content/uploads/2026/06/BOAA-Agenda_July-1-2026_ms_final_clean.pdf",
   "value_is_estimate": false,
   "zip": null
  },
@@ -2167,7 +3373,7 @@
   "category": "bids",
   "city": null,
   "county": "Hillsborough",
-  "description": "CMAR qualifications for preconstruction and construction services on new construction and rehabilitation at the Central Wastewater Treatment facility, including lift stations, storage tanks, ponds, stormwater systems, demolition, site work, and underground utilities.",
+  "description": "CMAR qualification proposals for new construction and rehabilitation at the Central Wastewater facility, including lift stations, storage tanks, ponds, stormwater systems, demolition, site work, electrical, and underground utilities.",
   "design_team": null,
   "due_date": null,
   "est_value": 155000000.0,
@@ -2186,10 +3392,10 @@
   ],
   "is_public_bid": true,
   "key": "f464a41eec2e",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "new_construction": true,
   "owner": "Hillsborough County Water Resources Department",
-  "project_type": "site_civil",
+  "project_type": "other",
   "reasons": [
    "rfq"
   ],
@@ -2203,9 +3409,57 @@
   "sqft": null,
   "stage": "rfq",
   "tier": "excluded",
-  "title": "Construction Manager At-Risk for Central Wastewater Treatment Improvements",
+  "title": "Central Wastewater Treatment Improvements Project",
   "units": null,
   "url": "https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/notice-of-select-upcoming-procurements",
+  "value_is_estimate": false,
+  "zip": null
+ },
+ "f469c9574a27": {
+  "address": null,
+  "applicant": null,
+  "category": "bids",
+  "city": "Tampa",
+  "county": "Pinellas",
+  "description": "City of Tampa solicitation for flashers and load switches for use by various City departments.",
+  "design_team": null,
+  "due_date": null,
+  "est_value": null,
+  "excluded_because": [
+   "not commercial or residential building work"
+  ],
+  "first_seen": "2026-12-07",
+  "flags": [],
+  "hearing_date": null,
+  "history": [
+   {
+    "date": "2026-12-07",
+    "source": "OpenGov bid alerts (Tampa, St. Pete, Pinellas County, Pinellas Schools)",
+    "stage": "bid_open"
+   }
+  ],
+  "is_public_bid": true,
+  "key": "f469c9574a27",
+  "last_seen": "2026-12-07",
+  "new_construction": null,
+  "owner": "City of Tampa",
+  "project_type": "supply",
+  "reasons": [
+   "bid open"
+  ],
+  "reference": null,
+  "score": 20,
+  "sector": "other",
+  "single_trade": false,
+  "source_id": "opengov_email_alerts",
+  "source_name": "OpenGov bid alerts (Tampa, St. Pete, Pinellas County, Pinellas Schools)",
+  "source_url": "https://procurement.opengov.com",
+  "sqft": null,
+  "stage": "bid_open",
+  "tier": "excluded",
+  "title": "Flashers and Load Switches",
+  "units": null,
+  "url": "https://url856.opengov.com/ls/click?upn=u001.5qmbCqwQOTPvopPQAW5qNvHCEUBx86lrvxbKofnX-2B2TQvxzlH-2BQOzPtXLpFRN5AUNDFGnNpDQdUJNIKm67ViOeaEYFetfUjImpfVbQZPe5w-3D4KDq_v5tiE2AyTGCtabgkOS4xkHElxwtXTwQ3qJuN-2B-2FPcPhn6uDQMwo5KlcxDVvCKsjN6jUeqFC-2BuPJUNcsLB4Y1oYBZLqw99095ksXcYkYPYxtYqIOlWoarzlxouG90DDRQBxhteXxhct1Ff6LOVYlUVMFYf-2BVAW42l1vF1AtJJ30eSjT0TlJEuOAtgJhLb-2BDjy9KHJFD9WNQiRDhjqGyOqowQfI-2FRJOk3k0q1T7MG-2FlNKmTTOwf4zvY5-2BNolzXiFkVbgNOIcif87OYE9dlwZmd3U2NULb07HfQFpYr2SxQ72VuZetJT0yjq5CzUMnWH3Ejz8fbEusazH51ZeM-2BfF6-2Fv4tdZqtKceXHLJe-2FZjhSv7m4WulM2vzbL623nRfAuJdyZaCWiso7gH9IxiNYK-2FhHYO8kMQKrt26SwpCFrFvRHX-2FXzOvFC0ZBpHm8KKjiwNUT9f38ei0EQrIfQYxAhFROEwY-2BNrsUZkkpt-2Bcc7hZfk1PkPQCE9xc1ib-2BmecvoiX4T-2F",
   "value_is_estimate": false,
   "zip": null
  },
@@ -2215,7 +3469,7 @@
   "category": "bids",
   "city": "Largo",
   "county": "Pinellas",
-  "description": "City of Largo solicitation for disposition of a residential lot at 2660 Adrian Avenue for affordable housing development.",
+  "description": "City of Largo is soliciting qualifications for the disposition of a residential lot for affordable housing.",
   "design_team": null,
   "due_date": "2027-01-04",
   "est_value": null,
@@ -2232,7 +3486,7 @@
   ],
   "is_public_bid": true,
   "key": "f5f53df57925",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "new_construction": null,
   "owner": "City of Largo",
   "project_type": "other",
@@ -2280,8 +3534,8 @@
   ],
   "is_public_bid": true,
   "key": "f69edf4efe6f",
-  "last_seen": "2026-11-30",
-  "new_construction": null,
+  "last_seen": "2026-12-07",
+  "new_construction": false,
   "owner": "City of Tampa",
   "project_type": "site_civil",
   "reasons": [
